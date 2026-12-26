@@ -20,7 +20,7 @@
 | **HUMAN CODE** | School research project site, built with my group. It has an AI assistant that answers from the research itself. | [humancode.cc.cd](https://humancode.cc.cd) |
 | **KENZ** | My own AI app for Android and the web: chat, voice, and everyday tools. | in progress |
 | **شبكة الأنباء** | My news network: news, party coverage, and daily posts. | [elanbaa.site](https://elanbaa.site) |
-| **Portfolio** | My personal site: who I am and what I've built. | [kero-portfolio.surge.sh](https://kero-portfolio.surge.sh) |
+| **Portfolio** | My personal site: who I am and what I've built. | [kero.kero-php.workers.dev](https://kero.kero-php.workers.dev) |
 
 ## Learning
 
